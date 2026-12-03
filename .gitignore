@@ -1,0 +1,30 @@
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+~$*
+
+# Power BI files
+*.pbix
+*.pbit
+
+# Power BI temporary cache
+.cache/
+
+# SQL Server backup and database files
+*.bak
+*.trn
+*.mdf
+*.ldf
+
+# Editor settings
+.vscode/
+.idea/
